@@ -1,0 +1,214 @@
+/* General reset and base styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #333945; /* Dark background to match the outside edge of the image */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Header Styling --- */
+.header {
+    background-color: #333945; /* Matches body/outer background */
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo image styling - replaces the text logo */
+.logo-image {
+    height: 40px; /* Adjust based on your logo dimensions */
+    width: auto;
+}
+
+/* --- Main Content Container --- */
+.main-content-container {
+    flex-grow: 1;
+    background-color: #f0f0f0; /* Light gray background for the main content area */
+    padding: 30px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center the profile card */
+}
+
+.page-title {
+    font-size: 2.2em;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 600px; /* Align title with card width */
+    text-align: left;
+}
+
+/* --- Profile Card Styling --- */
+.profile-card {
+    background-color: white;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 600px; /* Fixed width for the profile card */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.avatar-container {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    /* Border effect to match the image's blue/orange border */
+    border: 3px solid #ff6600; 
+    padding: 5px; 
+    background-color: #e6e6fa; /* Light blue/lavender background color */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.avatar-initials {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #333;
+}
+
+.user-details {
+    margin-bottom: 30px;
+}
+
+.user-name {
+    font-size: 1.5em;
+    font-weight: 500;
+    color: #333;
+    margin: 0;
+}
+
+.user-handle {
+    font-size: 1em;
+    color: #777;
+    margin: 5px 0 0 0;
+}
+
+.about-seller-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 10px 0;
+    width: 100%;
+    text-align: left;
+}
+
+.contact-info {
+    width: 100%;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 8px 0;
+}
+
+.contact-icon {
+    font-size: 1.2em;
+    color: #ff6600; /* Orange color for icons */
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+}
+
+.contact-text {
+    font-size: 1em;
+    color: #555;
+}
+
+/* --- Active Listings Styling (The dark card) --- */
+.listings-title {
+    font-size: 1.8em;
+    font-weight: normal;
+    color: #333; /* White title text against the dark container */
+    margin: 20px 0 15px 0;
+    width: 100%;
+    max-width: 660px; /* Wider than the profile card */
+    text-align: left;
+}
+
+.listings-container {
+     width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.listing-item {
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.listing-details {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.listing-image-placeholder {
+    width: 50px;
+    height: 50px;
+    background-color: #eee;
+    border-radius: 5px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Specific placeholders for visual fidelity (since we don't have the actual images) */
+.phone-1 {
+    /* Subtle blue/white device look */
+    background: linear-gradient(to right, #4c6888, #b0c4de); 
+}
+.phone-2 {
+    /* Subtle warmer/orange device look */
+    background: linear-gradient(to right, #e8a97c, #f7d9c4);
+}
+.listing-name {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.listing-posted {
+    font-size: 0.9em;
+    color: #777;
+    margin: 3px 0 0 0;
+}
+
+.listing-price p {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #ff6600; /* Orange price color */
+    margin: 0;
+}

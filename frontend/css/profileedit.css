@@ -1,0 +1,203 @@
+/* General reset and base styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #333945; /* Dark background to match the outside edge of the image */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Header Styling --- */
+.header {
+    background-color: #333945; /* Matches body/outer background */
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo image styling - replaces the text logo */
+.logo-image {
+    height: 40px; /* Adjust based on your logo dimensions */
+    width: auto;
+}
+
+/* --- Main Content Container --- */
+.main-content-container {
+    flex-grow: 1;
+    background-color: #f0f0f0; /* Light gray background for the main content area */
+    padding: 30px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center the profile card */
+}
+
+.page-title {
+    font-size: 2.2em;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 600px; /* Align title with card width */
+    text-align: left;
+}
+
+/* --- Profile Card Styling --- */
+.profile-card {
+    background-color: white;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 600px; /* Fixed width for the profile card */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Avatar Section */
+.avatar-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.avatar-container {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    /* Gradient border effect to match the image's blue/orange border */
+    border: 3px solid #ff6600; 
+    padding: 5px; /* Creates space for the thick border */
+    background-color: #e6e6fa; /* Light blue/lavender background color */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.avatar-initials {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #333;
+}
+
+.change-photo-btn {
+    background-color: transparent;
+    color: #ff6600;
+    border: none;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.change-photo-btn:hover {
+    text-decoration: underline;
+}
+
+/* Profile Form */
+.profile-form {
+    width: 100%;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1em;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.phone-disabled {
+    background-color: #f5f5f5;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #777;
+}
+
+.phone-text {
+    font-size: 1em;
+}
+
+/* Section Divider */
+.section-divider {
+    height: 1px;
+    background-color: #ddd;
+    margin: 30px 0;
+}
+
+/* Security Section */
+.security-section h3 {
+    font-size: 1.2em;
+    font-weight: normal;
+    color: #333;
+    margin: 0;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.save-btn {
+    background-color: #ff6600; /* Bright orange button */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1;
+    margin-right: 15px;
+    transition: background-color 0.2s;
+}
+
+.save-btn:hover {
+    background-color: #e55c00;
+}
+
+.cancel-btn {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ddd;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1;
+    margin-left: 15px;
+    transition: background-color 0.2s;
+}
+
+.cancel-btn:hover {
+    background-color: #e0e0e0;
+}

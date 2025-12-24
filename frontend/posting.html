@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Your Phone For Sale - Swapcell</title>
+    <link rel="stylesheet" href="posting.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo-container">
+            <img src="images/Screenshot_2025-11-17_090550-removebg-preview.png" alt="Swapcell Logo" class="logo-image">
+        </div>
+    </div>
+
+    <div class="content-container">
+        <div class="posting-card">
+            <h2 class="card-title">Post Your Phone For Sale</h2>
+            <form action="publish.html" method="get">
+                
+                <input type="text" placeholder="Phone Name" class="input-field" required>
+
+                <select name="condition" class="input-field" required>
+                    <option value="" disabled selected>Select Condition</option>
+                    <option value="like-new">Like New</option>
+                    <option value="used">Used</option>
+                    <option value="fair">Fair</option>
+                </select>
+
+                <input type="text" placeholder="Price" class="input-field" required>
+
+                <input 
+                    type="tel" 
+                    placeholder="Phone Number (10 digits)" 
+                    class="input-field" 
+                    pattern="[0-9]{10}" 
+                    title="Phone number must be 10 digits"
+                    required
+                >
+
+                <textarea placeholder="Description" class="input-field description-field" required></textarea>
+                
+                <div class="image-upload-container">
+                    
+                    <label for="photo1" class="image-upload-btn" id="photo1-label">
+                        <img id="photo1-preview" src="#" alt="Image Preview" class="preview-image">
+                        <span class="icon" id="photo1-icon">+</span>
+                    </label>
+                    <input type="file" id="photo1" name="photo1" accept="image/*" style="display: none;" required> 
+
+                    <label for="photo2" class="image-upload-btn" id="photo2-label">
+                        <img id="photo2-preview" src="#" alt="Image Preview" class="preview-image">
+                        <span class="icon" id="photo2-icon">+</span>
+                    </label>
+                    <input type="file" id="photo2" name="photo2" accept="image/*" style="display: none;"> 
+                    
+                    <button type="submit" class="submit-btn">Submit Listing</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="tips-card">
+            <h3 class="tips-title">Tips for selling</h3>
+            <ul class="tips-list">
+                <li>Clean your device</li>
+                <li>Take clear photos</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script>
+        function setupImagePreview(inputId, previewId, iconId) {
+            document.getElementById(inputId).addEventListener('change', function(event) {
+                const file = event.target.files[0];
+                const preview = document.getElementById(previewId);
+                const icon = document.getElementById(iconId);
+
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        preview.src = e.target.result;
+                        preview.style.opacity = '1';
+                        icon.style.opacity = '0';
+                    };
+                    reader.readAsDataURL(file);
+                } else {
+                    preview.src = '#';
+                    preview.style.opacity = '0';
+                    icon.style.opacity = '1';
+                }
+            });
+        }
+
+        setupImagePreview('photo1', 'photo1-preview', 'photo1-icon');
+        setupImagePreview('photo2', 'photo2-preview', 'photo2-icon');
+    </script>
+</body>
+</html>

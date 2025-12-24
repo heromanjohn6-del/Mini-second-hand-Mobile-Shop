@@ -1,0 +1,202 @@
+/* General reset and base styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Light background for the overall page */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Header Styling (Matches previous designs) --- */
+.header {
+    background-color: #333945; /* Dark background for the header */
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo image styling - replaces the text logo */
+.logo-image {
+    height: 40px; /* Adjust based on your logo dimensions */
+    width: auto;
+}
+
+/* --- Content Container & Background --- */
+.content-container {
+    flex-grow: 1;
+    /* Light warm gray background to match the area around the card */
+    background-color: #e8e4e0; 
+    display: flex;
+    align-items: center; /* Center vertically */
+    justify-content: center; /* Center horizontally */
+}
+
+/* --- Log In Card Styling --- */
+.login-card {
+    background-color: #f8f8f8; /* Very light, off-white card background */
+    padding: 40px 60px;
+    border-radius: 15px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 380px; /* Fixed width for the form card */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* Subtle blue tint on the card, as seen in the image */
+    background: linear-gradient(to bottom, #f0f3f8, #f8f8f8); 
+}
+
+.card-title {
+    font-size: 2em;
+    font-weight: normal;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* --- Input Fields --- */
+.input-field {
+    width: 100%;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box; 
+    font-size: 1.1em;
+    color: #333;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); /* Subtle shadow for depth */
+}
+
+.password-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px; /* Overrides the margin from .input-field */
+}
+
+.password-field {
+    margin-bottom: 0; /* Clear margin so container dictates spacing */
+    /* Increased padding to keep text clear of the icon */
+    padding-right: 40px; 
+}
+
+/* NEW CSS for Custom Password Toggle Position */
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    /* Moved closer to the right edge */
+    right: 15px; 
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888; /* Slightly darker gray for better visibility */
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+.password-toggle .custom-icon {
+    /* Styles to make the placeholder character look more like the image */
+    font-style: normal;
+    font-weight: bold;
+    color: #999;
+}
+
+
+.options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 30px;
+    font-size: 0.9em;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    color: #555;
+    cursor: pointer;
+}
+
+.remember-me input[type="radio"] {
+    margin-right: 5px;
+    /* Customizing the radio button */
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #aaa;
+    border-radius: 50%;
+    outline: none;
+    cursor: pointer;
+    background-color: white;
+    position: relative;
+}
+
+.remember-me input[type="radio"]:checked {
+    border-color: #2ecc71; /* Green color when checked */
+}
+
+.remember-me input[type="radio"]:checked::before {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 6px;
+    height: 6px;
+    background-color: #2ecc71;
+    border-radius: 50%;
+}
+
+.forgot-password-link {
+    color: #007bff; /* Blue link color */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.forgot-password-link:hover {
+    text-decoration: underline;
+}
+
+/* --- Sign In Button --- */
+.sign-in-btn {
+    width: 100%;
+    background-color: #4CAF50; /* Green button color */
+    background-color: #47bc8c; /* Exact shade from image */
+    color: white;
+    border: none;
+    padding: 15px 0;
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: background-color 0.2s;
+}
+
+.sign-in-btn:hover {
+    background-color: #3da57e;
+}
+
+/* --- Sign Up Link --- */
+.signup-text {
+    font-size: 1em;
+    color: #555;
+    margin: 0;
+}
+
+.create-account-link {
+    color: #007bff; /* Blue link color */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.create-account-link:hover {
+    text-decoration: underline;
+}

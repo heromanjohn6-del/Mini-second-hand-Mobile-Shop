@@ -1,0 +1,197 @@
+/* General reset and base styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f0e6e6; 
+}
+
+/* --- Header Styling --- */
+.header {
+    background-color: #333945; 
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    height: 60px; 
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.logo-image {
+    height: 40px; 
+    width: auto;
+}
+.logo-text {
+    color: white;
+}
+
+
+/* --- Main Content Layout --- */
+.login-page-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #f0e6e6, #f5f0f0); 
+}
+
+/* --- Login/Sign Up Card --- */
+.login-card-container {
+    width: 380px;
+    background-color: #e6e9f0; 
+    padding: 60px 40px;
+    border-radius: 25px; 
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+}
+
+/* --- Title Styles --- */
+.login-title, .signup-title {
+    font-family: 'Times New Roman', serif; 
+    font-size: 2.5em;
+    font-weight: 700; 
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+/* --- Form Shared Styling --- */
+.login-form, .signup-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Styles for the Name*, Email*, Password* labels on the Sign Up page */
+.signup-form label {
+    display: block; 
+    text-align: left;
+    font-size: 1.05em;
+    font-weight: 500;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+/* Input Fields (Highly rounded, white, borderless) */
+.form-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none; 
+    border-radius: 30px; 
+    box-sizing: border-box; 
+    font-size: 1em;
+    background-color: white; 
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05); 
+}
+
+.form-group input:focus {
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+    outline: none;
+}
+
+/* --- Login Specific Styles --- */
+.password-input-container {
+    position: relative;
+}
+.password-toggle {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    cursor: pointer;
+    font-size: 1.1em;
+}
+
+/* Form Options for Login */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    font-size: 0.95em;
+}
+.remember-me {
+    display: flex;
+    align-items: center;
+    color: #555;
+}
+.remember-me label {
+    margin-left: 5px;
+}
+.forgot-password-link {
+    color: #007bff; 
+    font-weight: 500;
+    text-decoration: none;
+}
+.forgot-password-link:hover {
+    text-decoration: underline;
+}
+
+/* --- Sign In / Create Account Button (Green Style) --- */
+.sign-in-btn {
+    width: 100%;
+    background-color: #4CAF50; 
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px; 
+    font-size: 1.3em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4); 
+}
+
+.sign-in-btn:hover {
+    background-color: #45a049;
+}
+
+/* --- Register Prompt --- */
+.register-prompt {
+    margin-top: 40px;
+    font-size: 1em;
+    color: #777;
+}
+
+.create-account-link, .login-link {
+    color: #007bff; 
+    font-weight: 600;
+    text-decoration: underline;
+}
+.create-account-link:hover, .login-link:hover {
+    color: #0056b3;
+}
+
+/* Error Message Styling (Ensure these styles are present) */
+.error-message {
+    color: #d9534f;
+    background-color: #f2dede;
+    border: 1px solid #ebccd1;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    font-size: 0.95em;
+    text-align: center;
+}
+.success-message {
+    color: #3c763d;
+    background-color: #dff0d8;
+    border: 1px solid #d6e9c6;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    font-size: 0.95em;
+    text-align: center;
+}

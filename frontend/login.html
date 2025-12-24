@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swapcell - Log In</title>
+    <link rel="stylesheet" href="login.css"> 
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo-container">
+            <img src="../frontend/images/Screenshot_2025-11-17_090550-removebg-preview.png" alt="Swapcell Logo" class="logo-image">
+        </div>
+    </div>
+
+    <div class="login-page-container">
+        
+        <div class="login-card-container">
+            <h1 class="login-title">Log In</h1>
+            
+            
+            <form action="../backend/login.php" method="POST" class="login-form">
+                
+                <div class="form-group">
+                    <input type="text" id="email" name="email" placeholder="Email" required>
+                </div>
+                
+                <div class="form-group">
+                    <div class="password-input-container">
+                        <input type="password" id="password" name="password" placeholder="Password" required>
+                        <span class="password-toggle"></span>
+                    </div>
+                </div>
+                
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="radio" id="remember" name="remember_me" value="yes"> 
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="forgot_password.html" class="forgot-password-link">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="sign-in-btn">Sign In</button>
+            </form>
+
+            <div class="register-prompt">
+                <p>Are you new? <a href="register.html" class="create-account-link">Create an Account</a></p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

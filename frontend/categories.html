@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Available Phones - Swapcell</title>
+    <link rel="stylesheet" href="categories.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo-container">
+            <img src="images/Screenshot_2025-11-17_090550-removebg-preview.png" alt="Swapcell Logo" class="logo-image">
+        </div>
+        
+        <div class="search-bar">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="Search">
+        </div>
+
+        <div class="user-menu">
+            <a href="#" class="profile-link">
+                <div class="profile-icon"></div>
+            </a>
+            
+            <div class="menu-dropdown-container">
+                <div class="menu-icon" id="moreOptionsBtn">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+                <div class="dropdown-content" id="myDropdown">
+                    <a href="#">My Profile</a>
+                    <a href="#">Settings</a>
+                    <a href="#">Help</a>
+                    <a href="#" class="logout-link">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content-container">
+        <h1 class="page-title">All Available Phones</h1>
+        
+        <div class="phones-grid">
+            <!-- Phone Listing 1 -->
+            <div class="phone-card">
+                <div class="phone-image-container">
+                    <img src="images/651a9464fe61d662447e7661-straight-talk-apple-iphone-13-mini.jpg" alt="iPhone 13" class="phone-image">
+                </div>
+                <div class="phone-details">
+                    <h3 class="phone-name">Iphone 13</h3>
+                    <p class="seller-name">John Rai</p>
+                    <p class="phone-price">NPR 45,000</p>
+                </div>
+            </div>
+
+            <!-- Phone Listing 2 -->
+            <div class="phone-card">
+                <div class="phone-image-container">
+                    <img src="images/651a9464fe61d662447e7661-straight-talk-apple-iphone-13-mini.jpg" alt="iPhone 13" class="phone-image">
+                </div>
+                <div class="phone-details">
+                    <h3 class="phone-name">Iphone 13</h3>
+                    <p class="seller-name">John Rai</p>
+                    <p class="phone-price">NPR 45,000</p>
+                </div>
+            </div>
+
+            <!-- Phone Listing 3 -->
+            <div class="phone-card">
+                <div class="phone-image-container">
+                    <img src="images/651a9464fe61d662447e7661-straight-talk-apple-iphone-13-mini.jpg" alt="iPhone 13" class="phone-image">
+                </div>
+                <div class="phone-details">
+                    <h3 class="phone-name">Iphone 13</h3>
+                    <p class="seller-name">John Rai</p>
+                    <p class="phone-price">NPR 45,000</p>
+                </div>
+            </div>
+
+            <!-- Phone Listing 4 -->
+            <div class="phone-card">
+                <div class="phone-image-container">
+                    <img src="images/651a9464fe61d662447e7661-straight-talk-apple-iphone-13-mini.jpg" alt="iPhone 13" class="phone-image">
+                </div>
+                <div class="phone-details">
+                    <h3 class="phone-name">Iphone 13</h3>
+                    <p class="seller-name">John Rai</p>
+                    <p class="phone-price">NPR 45,000</p>
+                </div>
+            </div>
+
+            <!-- Phone Listing 5 -->
+            <div class="phone-card">
+                <div class="phone-image-container">
+                    <img src="images/651a9464fe61d662447e7661-straight-talk-apple-iphone-13-mini.jpg" alt="iPhone 13" class="phone-image">
+                </div>
+                <div class="phone-details">
+                    <h3 class="phone-name">Iphone 13</h3>
+                    <p class="seller-name">John Rai</p>
+                    <p class="phone-price">NPR 45,000</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("moreOptionsBtn").addEventListener("click", function() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        });
+
+        window.onclick = function(event) {
+            if (!event.target.matches('#moreOptionsBtn') && !event.target.closest('.menu-icon')) {
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

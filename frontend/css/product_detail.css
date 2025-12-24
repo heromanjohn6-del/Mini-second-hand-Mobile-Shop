@@ -1,0 +1,358 @@
+/* General reset and base styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; 
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none; 
+    color: inherit; 
+}
+
+/* --- Header Styling (Consistent with other pages) --- */
+.header {
+    background-color: #333945; 
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo image styling - replaces the text logo */
+.logo-image {
+    height: 40px; /* Adjust based on your logo dimensions */
+    width: auto;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 15px;
+    width: 400px;
+}
+
+.search-icon {
+    color: #555;
+    margin-right: 10px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    padding: 5px 0;
+    font-size: 1em;
+    width: 100%;
+}
+
+/* --- User Menu & Dropdown Styling --- */
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-link { /* Wrapper for the profile icon to make it a button/link */
+    text-decoration: none;
+    display: block;
+}
+
+.profile-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #999;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.menu-dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+
+.menu-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+    padding: 5px; /* Added padding to make the click area larger */
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+.menu-icon:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu-icon div {
+    width: 20px;
+    height: 3px;
+    background-color: white;
+    border-radius: 1px;
+}
+
+.dropdown-content {
+    display: none; /* Hidden by default */
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 10;
+    right: 0;
+    top: 100%; 
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.dropdown-content.show {
+    display: block; /* Shown when JS toggles the 'show' class */
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 0.95em;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.logout-link {
+    font-weight: bold;
+    color: #ff6600 !important; 
+}
+
+/* --- Main Content Layout --- */
+.main-content-container {
+    /* Uses the soft gradient background for consistency */
+    background: linear-gradient(to bottom, #f0e0e0, #f0f0f0); 
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-grow: 1;
+}
+
+/* --- Listing Card Styling (The main content box) --- */
+.listing-card {
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 800px; 
+    /* Soft white/light blue gradient background for the inner card */
+    background: white; 
+}
+
+/* --- Top Section (Image and Details) --- */
+.top-section {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+    align-items: flex-start;
+}
+
+.phone-image-container {
+    width: 350px; 
+    height: 350px; 
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #f5f5f5; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.phone-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Ensure the image fits nicely */
+}
+
+.details-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 350px;
+    height: fit-content;
+}
+
+.phone-title-details {
+    font-size: 2em;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 20px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.detail-item {
+    display: flex;
+    margin-bottom: 12px;
+    font-size: 1.1em;
+}
+
+.detail-label {
+    font-weight: normal;
+    color: #555;
+    width: 120px; 
+}
+
+.detail-value {
+    color: #333;
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.view-profile-row {
+    margin-bottom: 25px; 
+}
+
+.view-profile-link {
+    color: #007bff;
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 1em;
+    padding-left: 130px; 
+    display: block;
+}
+
+.contact-no-row {
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.contact-label {
+    font-weight: bold;
+    color: #333;
+}
+
+.contact-value {
+    font-weight: bold;
+    color: #ff6600; 
+}
+
+/* --- Bottom Section (Description) --- */
+.bottom-section {
+    padding-top: 30px;
+    border-top: 1px solid #ddd; 
+}
+
+.description-heading {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 15px 0;
+}
+
+.description-text {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+    text-align: justify;
+}
+
+/* ------------------------------------------------------------------ */
+/* --- MOBILE RESPONSIVENESS (Max Width 768px) --- */
+/* ------------------------------------------------------------------ */
+@media (max-width: 768px) {
+    
+    /* Global Adjustments */
+    .header {
+        padding: 10px 20px;
+    }
+    .search-bar {
+        display: none; /* Hide search bar to save space on small screens */
+    }
+    .user-menu {
+        gap: 10px;
+    }
+    
+    /* Main Content Layout Change */
+    .main-content-container {
+        padding: 20px 10px; 
+        align-items: stretch; /* Stretch content width */
+    }
+    
+    /* Listing Card Adjustments */
+    .listing-card {
+        padding: 20px;
+        width: auto; /* Allow card to fill container */
+        margin: 0;
+    }
+
+    /* Top Section Stacking */
+    .top-section {
+        flex-direction: column; /* Stack image and details vertically */
+        gap: 20px;
+    }
+    
+    /* Image Adjustments */
+    .phone-image-container {
+        width: 100%; /* Full width for image container */
+        max-width: 400px;
+        height: 300px; 
+        align-self: center;
+    }
+    
+    /* Details Box Adjustments */
+    .details-box {
+        padding: 15px;
+        max-width: 100%;
+        box-shadow: none; /* Remove box shadow for a cleaner look */
+    }
+    
+    .phone-title-details {
+        font-size: 1.5em; /* Smaller title */
+        margin-bottom: 10px;
+    }
+
+    .detail-item {
+        font-size: 1em;
+        margin-bottom: 8px;
+    }
+    
+    .detail-label {
+        width: 100px; /* Adjust label width */
+    }
+    
+    .view-profile-link {
+        padding-left: 110px; /* Adjust link position */
+        font-size: 0.9em;
+    }
+    
+    .contact-no-row {
+        font-size: 1.1em; 
+    }
+    
+    /* Description Section Adjustments */
+    .bottom-section {
+        padding-top: 20px;
+    }
+    
+    .description-heading {
+        font-size: 1.3em;
+    }
+    
+    .description-text {
+        font-size: 1em;
+    }
+}

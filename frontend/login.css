@@ -1,0 +1,173 @@
+/* General reset and base styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* Overall background color (Light beige/pink shown behind the card) */
+    background-color: #f0e6e6; 
+}
+
+/* --- Header Styling (Dark Bar from Screenshot 2) --- */
+.header {
+    /* Dark navy/charcoal color visible at the top */
+    background-color: #333945; 
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    /* Height matches the proportion in the screenshot */
+    height: 60px; 
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+/* Ensure the logo image fits the header */
+.logo-image {
+    height: 40px; 
+    width: auto;
+}
+
+/* --- Main Content Layout --- */
+.login-page-container {
+    /* Centers the card on the screen, filling the remaining height */
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Background transition matching the index page's general style */
+    background: linear-gradient(to bottom, #f0e6e6, #f5f0f0); 
+}
+
+/* --- Login Card (The centered, rounded component) --- */
+.login-card-container {
+    width: 380px;
+    /* Light lavender/grey card color from screenshot */
+    background-color: #e6e9f0; 
+    padding: 60px 40px;
+    border-radius: 25px; 
+    /* Soft, noticeable shadow */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+}
+
+.login-title {
+    font-size: 2.2em;
+    font-weight: 500; /* Medium font weight */
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+/* --- Form Styling --- */
+.login-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Input Fields (White background, heavily rounded, prominent padding) */
+.form-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none; 
+    /* Highly rounded corners */
+    border-radius: 30px; 
+    box-sizing: border-box; 
+    font-size: 1em;
+    background-color: white; 
+    /* Subtle shadow for depth */
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05); 
+}
+
+.form-group input:focus {
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+    outline: none;
+}
+
+/* Password Input Container for the Eye Icon */
+.password-input-container {
+    position: relative;
+}
+.password-toggle {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    cursor: pointer;
+    font-size: 1.1em;
+}
+
+/* Form Options (Remember Me and Forgot Password) */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    font-size: 0.95em;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    color: #555;
+}
+.remember-me label {
+    margin-left: 5px;
+}
+/* Styling the "Forgot Password" link */
+.forgot-password-link {
+    color: #007bff; 
+    font-weight: 500;
+    text-decoration: none;
+}
+.forgot-password-link:hover {
+    text-decoration: underline;
+}
+
+/* --- Sign In Button (Prominent Green) --- */
+.sign-in-btn {
+    width: 100%;
+    /* Bright green color from the screenshot */
+    background-color: #4CAF50; 
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px; /* Highly rounded, matches inputs */
+    font-size: 1.3em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    /* Prominent green button shadow */
+    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4); 
+}
+
+.sign-in-btn:hover {
+    background-color: #45a049;
+}
+
+/* --- Register Prompt --- */
+.register-prompt {
+    margin-top: 40px;
+    font-size: 1em;
+    color: #777;
+}
+
+.create-account-link {
+    color: #007bff; 
+    font-weight: 600;
+    text-decoration: underline;
+}
+.create-account-link:hover {
+    color: #0056b3;
+}

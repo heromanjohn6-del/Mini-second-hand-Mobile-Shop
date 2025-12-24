@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile - Swapcell</title>
+    <link rel="stylesheet" href="profileedit.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo-container">
+            <!-- Replaced text logo with image logo -->
+            <img src="images/Screenshot_2025-11-17_090550-removebg-preview.png" alt="Swapcell Logo" class="logo-image">
+        </div>
+    </div>
+
+    <div class="main-content-container">
+        <h1 class="page-title">Edit Profile</h1>
+
+        <div class="profile-card">
+            <div class="avatar-section">
+                <div class="avatar-container">
+                    <span class="avatar-initials">AG</span>
+                </div>
+                <button class="change-photo-btn">Change Photo</button>
+            </div>
+            
+            <form class="profile-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" value="Aryan Gurung">
+                </div>
+                
+                <div class="form-group">
+                    <label for="username">Username (Handle)</label>
+                    <input type="text" id="username" value="@aryan_gurung">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="Aryan_gurung.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <div class="phone-disabled">
+                        <span class="phone-text">Contact support to change your email</span>
+                    </div>
+                </div>
+                
+                <div class="section-divider"></div>
+                
+                <div class="security-section">
+                    <h3>Security</h3>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="save-btn">Save Changes</button>
+                    <button type="button" class="cancel-btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
